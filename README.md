@@ -39,11 +39,11 @@ A Python pipeline that reads news from PostgreSQL, detects business events and t
 
 ## Problem & motivation
 
-B2B sales teams need to know **not only who a company is** (firmographics from Crunchbase, CRM, etc.) but **when they are acting** — funding rounds, AI adoption, cloud migration, partnerships, hiring surges. News articles contain this timing information, but it is:
+B2B sales teams need to know **not only who a company is** (firmographics from Crunchbase, CRM, etc.) but **when they are acting** - funding rounds, AI adoption, cloud migration, partnerships, hiring surges. News articles contain this timing information, but it is:
 
-- **Unstructured** — buried in long articles and press releases
-- **Noisy** — industry trends, third-party mentions, and boilerplate look like signals
-- **Hard to rank** — raw article counts are not comparable across companies
+- **Unstructured** - buried in long articles and press releases
+- **Noisy** - industry trends, third-party mentions, and boilerplate look like signals
+- **Hard to rank** - raw article counts are not comparable across companies
 
 This extractor closes that gap by producing **traceable, sentence-level evidence** mapped to a **fixed enterprise signal taxonomy**, with a single **company score** suitable for ranking.
 
@@ -53,13 +53,13 @@ The design follows **human-centered AI (HCAI)** principles: rules and scores are
 
 ## What this project does
 
-| Input | Output |
-|-------|--------|
-| `companies`, `articles` in PostgreSQL (from a news scraper) | `article_sentences` — spaCy-split sentences |
-| Taxonomy YAML files | `article_relevance` — company–article filter |
-| Optional Ollama / OpenRouter | `extracted_signals` — evidence rows with confidence |
-| | `article_signal_scores` — per-article rollup |
-| | `signals` — one row per company (buckets + `signal_metadata` JSONB) |
+| Input                                                       | Output                                                              |
+| ----------------------------------------------------------- | ------------------------------------------------------------------- |
+| `companies`, `articles` in PostgreSQL (from a news scraper) | `article_sentences` - spaCy-split sentences                         |
+| Taxonomy YAML files                                         | `article_relevance` - company–article filter                        |
+| Optional Ollama / OpenRouter                                | `extracted_signals` - evidence rows with confidence                 |
+|                                                             | `article_signal_scores` - per-article rollup                        |
+|                                                             | `signals` - one row per company (buckets + `signal_metadata` JSONB) |
 
 **Typical full-corpus results (pipeline v3, rules-only):**
 
@@ -231,10 +231,10 @@ company_score = 0.6 × recency_weighted_max(article_scores)
 
 ### Company output (`signals` table)
 
-| Column | Description |
-|--------|-------------|
-| `ai_signal`, `cloud_signal`, … | Bucket summaries 0–100 for UI |
-| `signal_metadata` (JSONB) | `company_score`, `news_signal_score`, `article_count`, `signal_scores`, `ibm_product_scores`, `top_evidence` |
+| Column                         | Description                                                                                                  |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `ai_signal`, `cloud_signal`, … | Bucket summaries 0–100 for UI                                                                                |
+| `signal_metadata` (JSONB)      | `company_score`, `news_signal_score`, `article_count`, `signal_scores`, `ibm_product_scores`, `top_evidence` |
 
 **Integration read API (Python):**
 
@@ -353,20 +353,20 @@ Requires path to semantic index JSON (see `IBM_SEMANTIC_INDEX_BIG` in settings).
 
 ## Configuration
 
-| Setting | Default | Description |
-|---------|---------|-------------|
-| `PIPELINE_VERSION` | `"4"` | Stored on every row; bump when logic changes |
-| `RELEVANCE_MODE` | `lenient` | Article filter: lenient / balanced / strict |
-| `MIN_SIGNAL_CONFIDENCE` | `0.45` | Minimum confidence to store a signal |
-| `MAX_SIGNALS_PER_ARTICLE` | `15` | Cap per article |
-| `SEMANTIC_TECH_ENABLED` | `true` | Use sentence-transformers for tech context |
-| `SEMANTIC_MODEL` | `all-MiniLM-L6-v2` | Hugging Face model id |
-| `SEMANTIC_MIN_SIMILARITY` | `0.42` | Cosine threshold |
-| `LLM_ENABLED` | `false` | Enable LLM verification |
-| `LLM_PROVIDER` | `ollama` | `ollama` or `openrouter` |
-| `LLM_MODEL` | `llama3.2` | Model name |
+| Setting                   | Default            | Description                                  |
+| ------------------------- | ------------------ | -------------------------------------------- |
+| `PIPELINE_VERSION`        | `"4"`              | Stored on every row; bump when logic changes |
+| `RELEVANCE_MODE`          | `lenient`          | Article filter: lenient / balanced / strict  |
+| `MIN_SIGNAL_CONFIDENCE`   | `0.45`             | Minimum confidence to store a signal         |
+| `MAX_SIGNALS_PER_ARTICLE` | `15`               | Cap per article                              |
+| `SEMANTIC_TECH_ENABLED`   | `true`             | Use sentence-transformers for tech context   |
+| `SEMANTIC_MODEL`          | `all-MiniLM-L6-v2` | Hugging Face model id                        |
+| `SEMANTIC_MIN_SIMILARITY` | `0.42`             | Cosine threshold                             |
+| `LLM_ENABLED`             | `false`            | Enable LLM verification                      |
+| `LLM_PROVIDER`            | `ollama`           | `ollama` or `openrouter`                     |
+| `LLM_MODEL`               | `llama3.2`         | Model name                                   |
 
-Environment variables override several LLM and semantic settings — see `config/settings.py`.
+Environment variables override several LLM and semantic settings - see `config/settings.py`.
 
 ---
 
@@ -375,27 +375,27 @@ Environment variables override several LLM and semantic settings — see `config
 ### Standard full run
 
 ```bash
-# Step 1 — split article bodies into sentences (spaCy)
+# Step 1 - split article bodies into sentences (spaCy)
 python pipeline/split_articles.py
 
-# Step 2 — mark articles relevant / irrelevant per company
+# Step 2 - mark articles relevant / irrelevant per company
 python pipeline/filter_articles.py --reassess --mode lenient
 
-# Step 3 — extract signals and aggregate companies
+# Step 3 - extract signals and aggregate companies
 python pipeline/extract_signals.py --workers 4 --quiet
 ```
 
 ### Useful flags (`extract_signals.py`)
 
-| Flag | Purpose |
-|------|---------|
-| `--limit N` | Process first N articles only |
-| `--offset N` | Skip first N articles (pagination) |
-| `--article-id UUID` | Re-process a single article |
-| `--workers 4` | Parallel workers (use `1` with Ollama) |
-| `--llm-verify` | Enable LLM verification |
-| `--no-llm-verify` | Force rules-only |
-| `--no-aggregate` | Skip company-level rollup |
+| Flag                | Purpose                                |
+| ------------------- | -------------------------------------- |
+| `--limit N`         | Process first N articles only          |
+| `--offset N`        | Skip first N articles (pagination)     |
+| `--article-id UUID` | Re-process a single article            |
+| `--workers 4`       | Parallel workers (use `1` with Ollama) |
+| `--llm-verify`      | Enable LLM verification                |
+| `--no-llm-verify`   | Force rules-only                       |
+| `--no-aggregate`    | Skip company-level rollup              |
 
 ### LLM verification run (subset recommended first)
 
@@ -436,13 +436,13 @@ python scripts/evaluate_labels.py datasets/evaluation/labeling_sheet.csv \
 
 **Latest rules-only baseline** (`datasets/evaluation/report.json`):
 
-| Metric | Value |
-|--------|-------|
-| Precision @ 0.45 | 1.00 |
-| Recall @ 0.45 | 0.114 |
-| F1 | 0.205 |
-| Accuracy | 0.69 |
-| Canonical signal accuracy (on gold positives) | 5.7% |
+| Metric                                        | Value |
+| --------------------------------------------- | ----- |
+| Precision @ 0.45                              | 1.00  |
+| Recall @ 0.45                                 | 0.114 |
+| F1                                            | 0.205 |
+| Accuracy                                      | 0.69  |
+| Canonical signal accuracy (on gold positives) | 5.7%  |
 
 Interpretation: the rules layer is **conservative** (high precision, low recall). LLM verification and taxonomy tuning are documented improvement paths.
 
@@ -480,7 +480,7 @@ Company-level output is consumed by ranking systems via PostgreSQL `signals` + `
 - Apply gated tier bonus to `priority_score` (evidence confidence ≥ 0.55, `news_signal_score` ≥ 30)
 - Display `News: N articles` in lead signals
 
-The extractor runs **offline**; downstream apps **read** the latest `signals` rows — no per-request extraction.
+The extractor runs **offline**; downstream apps **read** the latest `signals` rows - no per-request extraction.
 
 **Contract fields for integrators:**
 
@@ -568,51 +568,51 @@ This project sits at the intersection of **information extraction**, **event det
 
 ### Design influences
 
-| Area | How it appears in this repo |
-|------|----------------------------|
-| **Template-based / keyword IE** | Business events and tech contexts from YAML taxonomies |
-| **Dense retrieval / semantic similarity** | MiniLM embeddings for technology context |
-| **Open information extraction** | Sentence-level propositions with textual evidence preserved |
-| **Human-centered AI** | Transparent scores, stored evidence, optional LLM as verifier not black-box ranker |
-| **Recency-weighted aggregation** | News decay in `company_aggregator.py` (half-life 180d) |
+| Area                                      | How it appears in this repo                                                        |
+| ----------------------------------------- | ---------------------------------------------------------------------------------- |
+| **Template-based / keyword IE**           | Business events and tech contexts from YAML taxonomies                             |
+| **Dense retrieval / semantic similarity** | MiniLM embeddings for technology context                                           |
+| **Open information extraction**           | Sentence-level propositions with textual evidence preserved                        |
+| **Human-centered AI**                     | Transparent scores, stored evidence, optional LLM as verifier not black-box ranker |
+| **Recency-weighted aggregation**          | News decay in `company_aggregator.py` (half-life 180d)                             |
 
 ### Key references
 
-1. **Reimers, N., & Gurevych, I. (2019).** *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks.* Proceedings of EMNLP-IJCNLP.  
-   — Foundation for `sentence-transformers/all-MiniLM-L6-v2` used in technology context detection.
+1. **Reimers, N., & Gurevych, I. (2019).** _Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks._ Proceedings of EMNLP-IJCNLP.
+   - Foundation for `sentence-transformers/all-MiniLM-L6-v2` used in technology context detection.
 
-2. **Honnibal, M., Montani, I., et al.** *spaCy: Industrial-strength Natural Language Processing in Python.*  
-   — Sentence segmentation in `preprocessing/sentence_splitter.py`.  
-   https://spacy.io
+2. **Honnibal, M., Montani, I., et al.** _spaCy: Industrial-strength Natural Language Processing in Python._
+   - Sentence segmentation in `preprocessing/sentence_splitter.py`.  
+     https://spacy.io
 
-3. **Ahn, D. (2006).** *The stages of event extraction.* Proceedings of the Workshop on Annotating and Reasoning about Time and Events (ARTE).  
-   — Classical framing of event extraction stages (trigger → arguments → normalization).
+3. **Ahn, D. (2006).** _The stages of event extraction._ Proceedings of the Workshop on Annotating and Reasoning about Time and Events (ARTE).
+   - Classical framing of event extraction stages (trigger → arguments → normalization).
 
-4. **Grishman, R. (2019).** *Twenty-five years of information extraction.* Natural Language Engineering, 25(6), 677–692.  
-   — Survey of rule-based, statistical, and neural IE — motivates hybrid keyword + neural approach.
+4. **Grishman, R. (2019).** _Twenty-five years of information extraction._ Natural Language Engineering, 25(6), 677–692.
+   - Survey of rule-based, statistical, and neural IE - motivates hybrid keyword + neural approach.
 
-5. **Fader, A., Soderland, S., & Etzioni, O. (2011).** *Identifying relations for open information extraction.* EMNLP.  
-   — Open IE tradition of extracting (subject, predicate, object) propositions from text.
+5. **Fader, A., Soderland, S., & Etzioni, O. (2011).** _Identifying relations for open information extraction._ EMNLP.
+   - Open IE tradition of extracting (subject, predicate, object) propositions from text.
 
-6. **Shneiderman, B. (2020).** *Human-Centered Artificial Intelligence.* ACM Transactions on Interactive Intelligent Systems.  
-   — Motivates auditable scoring + human review rather than fully automated lead approval.
+6. **Shneiderman, B. (2020).** _Human-Centered Artificial Intelligence._ ACM Transactions on Interactive Intelligent Systems.
+   - Motivates auditable scoring + human review rather than fully automated lead approval.
 
-7. **Jurafsky, J., & Martin, J. H. (2023).** *Speech and Language Processing* (3rd ed. draft). Chapters on Information Extraction and Event Extraction.  
+7. **Jurafsky, J., & Martin, J. H. (2023).** _Speech and Language Processing_ (3rd ed. draft). Chapters on Information Extraction and Event Extraction.  
    https://web.stanford.edu/~jurafsky/slp3/
 
-8. **Chowdhury, G. G. (2023).** *Natural Language Processing.* Routledge.  
-   — Text classification, NER, and pipeline design for applied NLP systems.
+8. **Chowdhury, G. G. (2023).** _Natural Language Processing._ Routledge.
+   - Text classification, NER, and pipeline design for applied NLP systems.
 
-9. **Pascanu, D., Li, Y., & Hofmann, T. (2014).** *Assessing the quality of textual features for news clustering.* (and related work on news document quality).  
-   — Informs source-tier weighting and sentence quality heuristics.
+9. **Pascanu, D., Li, Y., & Hofmann, T. (2014).** _Assessing the quality of textual features for news clustering._ (and related work on news document quality).
+   - Informs source-tier weighting and sentence quality heuristics.
 
-10. **IBM Research — Enterprise AI & watsonx product literature** (for `ibm_semantic_products.yaml` mapping context).  
-    — Product–signal alignment for B2B fit scoring (application domain, not core IE method).
+10. **IBM Research - Enterprise AI & watsonx product literature** (for `ibm_semantic_products.yaml` mapping context).
+    - Product–signal alignment for B2B fit scoring (application domain, not core IE method).
 
 ### Related systems (grey literature)
 
-- **Semantic News Scraper** (companion project) — taxonomy-driven Google News ingestion into `lead_intelligence`
-- **Intelligent Sales Funnel** — HCAI lead ranking with rules, segment fit, optional preference learning, and news signal bonus
+- **Semantic News Scraper** (companion project) - taxonomy-driven Google News ingestion into `lead_intelligence`
+- **Intelligent Sales Funnel** - HCAI lead ranking with rules, segment fit, optional preference learning, and news signal bonus
 
 ---
 
@@ -640,6 +640,6 @@ Academic / research use. Adjust license file as required by your institution bef
 
 <div align="center">
 
-**Built for traceable, evidence-backed enterprise signals — not black-box lead scores.**
+**Built for traceable, evidence-backed enterprise signals - not black-box lead scores.**
 
 </div>
