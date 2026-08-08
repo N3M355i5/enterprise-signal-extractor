@@ -1,0 +1,144 @@
+# Canonical enterprise signals (~35). Used in company JSON output and ranking integration.
+
+version: 1
+
+signals:
+  Enterprise_AI_Investment:
+    label: "Enterprise AI Investment"
+    ibm_relevance: high
+
+  Enterprise_AI_Adoption:
+    label: "Enterprise AI Adoption"
+    ibm_relevance: high
+
+  Generative_AI_Investment:
+    label: "Generative AI Investment"
+    ibm_relevance: high
+
+  Generative_AI_Adoption:
+    label: "Generative AI Adoption"
+    ibm_relevance: high
+
+  AI_Innovation_Program:
+    label: "AI Innovation Program"
+    ibm_relevance: medium
+
+  Cloud_Modernization:
+    label: "Cloud Modernization"
+    ibm_relevance: high
+
+  Cloud_Investment:
+    label: "Cloud Investment"
+    ibm_relevance: high
+
+  Cloud_Adoption:
+    label: "Cloud Adoption"
+    ibm_relevance: high
+
+  Predictive_Maintenance_Adoption:
+    label: "Predictive Maintenance Adoption"
+    ibm_relevance: high
+
+  Asset_Management_Modernization:
+    label: "Asset Management Modernization"
+    ibm_relevance: high
+
+  Digital_Twin_Deployment:
+    label: "Digital Twin Deployment"
+    ibm_relevance: medium
+
+  Supply_Chain_Digitalization:
+    label: "Supply Chain Digitalization"
+    ibm_relevance: high
+
+  Supply_Chain_Investment:
+    label: "Supply Chain Investment"
+    ibm_relevance: medium
+
+  Cybersecurity_Investment:
+    label: "Cybersecurity Investment"
+    ibm_relevance: medium
+
+  Cybersecurity_Modernization:
+    label: "Cybersecurity Modernization"
+    ibm_relevance: medium
+
+  Automation_Expansion:
+    label: "Automation Expansion"
+    ibm_relevance: medium
+
+  IoT_Platform_Adoption:
+    label: "IoT Platform Adoption"
+    ibm_relevance: medium
+
+  Analytics_Platform_Investment:
+    label: "Analytics Platform Investment"
+    ibm_relevance: high
+
+  ERP_Modernization:
+    label: "ERP Modernization"
+    ibm_relevance: high
+
+  Sustainability_Tech_Investment:
+    label: "Sustainability Tech Investment"
+    ibm_relevance: medium
+
+  Healthcare_IT_Modernization:
+    label: "Healthcare IT Modernization"
+    ibm_relevance: medium
+
+  Smart_Manufacturing_Investment:
+    label: "Smart Manufacturing Investment"
+    ibm_relevance: high
+
+  Technology_Talent_Expansion:
+    label: "Technology Talent Expansion"
+    ibm_relevance: low
+
+  Technology_Acquisition:
+    label: "Technology Acquisition"
+    ibm_relevance: medium
+
+  Strategic_Tech_Partnership:
+    label: "Strategic Tech Partnership"
+    ibm_relevance: low
+
+  Operational_Tech_Need:
+    label: "Operational Tech Need"
+    ibm_relevance: medium
+
+  Compliance_Driven_Tech:
+    label: "Compliance-Driven Tech Change"
+    ibm_relevance: low
+
+  Digital_Transformation_Initiative:
+    label: "Digital Transformation Initiative"
+    ibm_relevance: high
+
+  Data_Platform_Investment:
+    label: "Data Platform Investment"
+    ibm_relevance: high
+
+  Hybrid_Cloud_Strategy:
+    label: "Hybrid Cloud Strategy"
+    ibm_relevance: high
+
+  AI_Partnership:
+    label: "AI Partnership"
+    ibm_relevance: medium
+
+  Cloud_Partnership:
+    label: "Cloud Partnership"
+    ibm_relevance: medium
+
+  Innovation_Lab_Launch:
+    label: "Innovation Lab Launch"
+    ibm_relevance: low
+
+  Tech_Expansion:
+    label: "Technology-Led Expansion"
+    ibm_relevance: low
+
+  Unclassified_Tech_Signal:
+    label: "Unclassified Tech Signal"
+    ibm_relevance: low

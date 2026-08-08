@@ -1,0 +1,33 @@
+{
+  "confidence_threshold": 0.4,
+  "detection": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "f1": 0.333,
+    "tp": 7,
+    "fp": 0,
+    "fn": 28,
+    "accuracy": 0.72,
+    "support": 100
+  },
+  "classification": {
+    "business_event_accuracy": 0.2,
+    "technology_context_accuracy": 0.114,
+    "canonical_signal_accuracy": 0.086,
+    "gold_signal_rows": 35
+  },
+  "calibration": {
+    "0.45-0.50": {
+      "total": 97,
+      "gold_positive_rate": 0.33
+    },
+    "0.50-0.60": {
+      "total": 2,
+      "gold_positive_rate": 1.0
+    },
+    "0.60-0.70": {
+      "total": 1,
+      "gold_positive_rate": 1.0
+    }
+  }
+}

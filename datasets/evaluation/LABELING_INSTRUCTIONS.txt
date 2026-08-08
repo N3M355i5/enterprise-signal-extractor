@@ -1,0 +1,105 @@
+ENTERPRISE SIGNAL EXTRACTOR — 100-SENTENCE EVALUATION GUIDE
+===========================================================
+
+Goal
+----
+Measure whether the rule-based pipeline extracts meaningful enterprise signals,
+not just keywords. Target: report precision/recall on a 100-sentence gold set.
+
+Generate the sheet
+------------------
+  python scripts/sample_labeling_sentences.py --output datasets/evaluation/labeling_sheet.csv --count 100
+
+Fill predictions (after labeling OR before to compare)
+----------------------------------------------------
+  python scripts/fill_predictions.py datasets/evaluation/labeling_sheet.csv
+
+Run evaluation metrics
+----------------------
+  python scripts/evaluate_labels.py datasets/evaluation/labeling_sheet.csv
+  python scripts/evaluate_labels.py datasets/evaluation/labeling_sheet.csv --json-out datasets/evaluation/report.json
+
+The script stratifies ~60% sentences with tech/business keyword hints and ~40% random
+sentences (hard negatives and boilerplate).
+
+Columns YOU fill (gold labels)
+------------------------------
+label_valid_signal:
+  yes     = sentence contains a real enterprise buying/adoption signal for the company
+  partial = weak or ambiguous (e.g. partnership only, vague "exploring AI")
+  no      = no signal (generic PR, third-party mention, industry trend without company action)
+
+label_business_event:
+  One of: Investment | Technology_Adoption | Modernization | Hiring | Acquisition |
+          Expansion | Partnership | Compliance | Operational_Challenge | Innovation | none
+
+label_technology_context:
+  One of: Generative_AI | Artificial_Intelligence | Cloud | Asset_Management |
+          Predictive_Maintenance | Digital_Twin | Supply_Chain | Cybersecurity |
+          Automation | IoT | Analytics | ERP | Sustainability | Healthcare_IT |
+          Manufacturing_IT | none
+
+label_commitment:
+  deployed | announced | planning | partnership_only | none
+
+label_canonical_signal:
+  Canonical id from taxonomy/canonical_signals.yaml (e.g. Generative_AI_Investment)
+  Use "none" if label_valid_signal is no.
+
+label_notes:
+  Free text — especially for partial/no cases.
+
+Columns filled LATER by pipeline (for comparison)
+-------------------------------------------------
+predicted_business_event, predicted_technology_context,
+predicted_canonical_signal, predicted_confidence
+
+Metrics to report in thesis
+---------------------------
+After labeling, compare gold vs predicted:
+
+1. Signal detection (binary)
+   - Gold positive: label_valid_signal in {yes, partial}
+   - Predicted positive: predicted_confidence >= 0.45
+   - Report: precision, recall, F1
+
+2. Business event classification (multi-class, gold yes/partial only)
+   - Accuracy + confusion matrix (collapse rare classes if needed)
+
+3. Technology context classification (same)
+
+4. End-to-end canonical signal match
+   - Exact match rate on gold yes cases
+
+5. Calibration (optional)
+   - Bucket predicted_confidence into [0-0.5), [0.5-0.7), [0.7-0.85), [0.85-1.0]
+   - Compare fraction of gold yes in each bucket
+
+Labeling tips
+-------------
+- Company must be the ACTOR (BMW invested), not just mentioned (Microsoft partnered with BMW)
+- "Exploring AI" → planning + partial, not full adoption
+- Syndicated/duplicate articles: label the sentence, note duplicate in label_notes
+- When unsure between two events, pick the more specific one and explain in notes
+
+Inter-rater reliability (optional, strengthens thesis)
+------------------------------------------------------
+Have a second person label 20 overlapping sentences. Report Cohen's kappa on
+label_valid_signal and business_event.
+
+Example rows (for reference)
+----------------------------
+S-example-1 | yes | Investment | Generative_AI | announced | Generative_AI_Investment
+  "BMW announced a €100 million investment to deploy Generative AI across European factories."
+
+S-example-2 | partial | Partnership | Artificial_Intelligence | partnership_only | AI_Partnership
+  "BMW is working with Microsoft on AI solutions for manufacturing."
+
+S-example-3 | no | none | none | none | none
+  "The automotive industry continues to face supply chain challenges globally."
+
+S-example-4 | yes | Technology_Adoption | Predictive_Maintenance | deployed | Predictive_Maintenance_Adoption
+  "Siemens has deployed predictive maintenance across 12 plants using IoT sensors."
+
+S-example-5 | no | none | Cloud | none | none
+  "Cloud computing is transforming how enterprises manage data."  (industry generalization)

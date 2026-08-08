@@ -1,0 +1,269 @@
+# Technology domains. Generative_AI is a child of Artificial_Intelligence for scoring inheritance.
+
+version: 1
+
+contexts:
+  Generative_AI:
+    parent: Artificial_Intelligence
+    description: LLMs, gen AI, copilots, content generation
+    keywords:
+      strong:
+        - generative ai
+        - gen ai
+        - large language model
+        - llm
+        - chatgpt
+        - copilot
+        - foundation model
+      moderate:
+        - ai assistant
+        - generative
+        - prompt
+    synonyms:
+      - genai
+      - gpt
+
+  Artificial_Intelligence:
+    parent: null
+    description: ML, AI platforms, computer vision, NLP (non-gen-AI specific)
+    keywords:
+      strong:
+        - artificial intelligence
+        - machine learning
+        - deep learning
+        - computer vision
+        - nlp
+        - ml platform
+        - ai platform
+      moderate:
+        - predictive model
+        - neural network
+        - data science
+        - intelligent automation
+        - ai chips
+        - ai computing
+        - ai capacity
+        - ai memory
+        - industrial data
+        - industry 4.0
+    synonyms:
+      - ai
+      - ml
+
+  Cloud:
+    parent: null
+    description: Public/private cloud, hybrid, cloud-native
+    keywords:
+      strong:
+        - cloud computing
+        - aws
+        - azure
+        - google cloud
+        - hybrid cloud
+        - cloud native
+        - kubernetes
+        - serverless
+      moderate:
+        - saas
+        - iaas
+        - paas
+        - multi-cloud
+    synonyms:
+      - cloud infrastructure
+
+  Asset_Management:
+    parent: null
+    description: EAM, asset lifecycle, field service
+    keywords:
+      strong:
+        - asset management
+        - enterprise asset management
+        - eam
+        - asset lifecycle
+        - field service management
+      moderate:
+        - maintenance management
+        - work order
+        - asset tracking
+    synonyms:
+      - maximo
+
+  Predictive_Maintenance:
+    parent: Asset_Management
+    description: Condition monitoring, failure prediction, uptime
+    keywords:
+      strong:
+        - predictive maintenance
+        - condition monitoring
+        - failure prediction
+        - predictive analytics maintenance
+        - uptime optimization
+      moderate:
+        - sensor data maintenance
+        - avoid downtime
+        - maintenance forecast
+    synonyms:
+      - pdm
+
+  Digital_Twin:
+    parent: null
+    description: Virtual replicas, simulation, IoT-backed models
+    keywords:
+      strong:
+        - digital twin
+        - virtual replica
+        - simulation model
+        - digital replica
+      moderate:
+        - twin platform
+        - virtual factory
+    synonyms: []
+
+  Supply_Chain:
+    parent: null
+    description: Logistics, planning, inventory, visibility
+    keywords:
+      strong:
+        - supply chain
+        - logistics platform
+        - inventory optimization
+        - demand planning
+        - warehouse management
+      moderate:
+        - procurement
+        - distribution network
+        - end-to-end visibility
+    synonyms:
+      - scm
+
+  Cybersecurity:
+    parent: null
+    description: Security operations, zero trust, identity, threat detection
+    keywords:
+      strong:
+        - cybersecurity
+        - zero trust
+        - siem
+        - threat detection
+        - identity management
+        - security operations
+      moderate:
+        - data protection
+        - encryption
+        - vulnerability
+    synonyms:
+      - infosec
+
+  Automation:
+    parent: null
+    description: RPA, workflow automation, industrial automation
+    keywords:
+      strong:
+        - robotic process automation
+        - rpa
+        - workflow automation
+        - process automation
+        - industrial automation
+      moderate:
+        - automate processes
+        - orchestration
+    synonyms: []
+
+  IoT:
+    parent: null
+    description: Connected devices, edge, sensor networks
+    keywords:
+      strong:
+        - internet of things
+        - iot platform
+        - edge computing
+        - sensor network
+        - connected devices
+      moderate:
+        - smart factory
+        - telemetry
+        - edge device
+    synonyms:
+      - iiot
+
+  Analytics:
+    parent: null
+    description: BI, data warehouse, real-time analytics
+    keywords:
+      strong:
+        - business intelligence
+        - data warehouse
+        - analytics platform
+        - real-time analytics
+        - data lake
+      moderate:
+        - dashboard
+        - reporting platform
+        - insights platform
+    synonyms:
+      - bi
+
+  ERP:
+    parent: null
+    description: Enterprise resource planning, finance/ops systems
+    keywords:
+      strong:
+        - erp
+        - enterprise resource planning
+        - sap
+        - oracle erp
+        - financial system modernization
+      moderate:
+        - core system
+        - back office
+    synonyms: []
+
+  Sustainability:
+    parent: null
+    description: ESG tech, emissions tracking, green IT
+    keywords:
+      strong:
+        - sustainability platform
+        - carbon tracking
+        - emissions monitoring
+        - esg reporting
+        - net zero
+      moderate:
+        - green it
+        - energy efficiency
+        - circular economy
+    synonyms:
+      - esg
+
+  Healthcare_IT:
+    parent: null
+    description: Clinical systems, health data, medtech platforms
+    keywords:
+      strong:
+        - electronic health record
+        - ehr
+        - clinical platform
+        - health data platform
+        - hospital information system
+      moderate:
+        - patient data
+        - telehealth platform
+    synonyms:
+      - healthtech
+
+  Manufacturing_IT:
+    parent: null
+    description: MES, shop floor, industry 4.0, smart manufacturing
+    keywords:
+      strong:
+        - manufacturing execution
+        - mes
+        - industry 4.0
+        - smart manufacturing
+        - shop floor
+        - production line digital
+      moderate:
+        - factory automation
+        - oee
+    synonyms:
+      - industry4

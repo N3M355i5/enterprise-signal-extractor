@@ -1,0 +1,4 @@
+PyYAML>=6.0
+psycopg2-binary>=2.9
+spacy>=3.7
+sentence-transformers>=2.7

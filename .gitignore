@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local runtime/output
+storage/
+runs/
+output/
+
+# Trained/local models
+trained-model/
+
+# Local databases / dumps
+*.dump
+*.sql
+*.sqlite
+*.db
+
+# Temporary files
+*.tmp
+*.bak

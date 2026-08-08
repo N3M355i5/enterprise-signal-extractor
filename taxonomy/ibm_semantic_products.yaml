@@ -1,0 +1,1218 @@
+version: 1
+source: semantic_index - Big.json
+entry_count: 239
+product_count: 38
+semantics:
+- industry: Financial Services
+  semantic: Governance
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM OpenPages
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: GRC
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Operational Risk
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Enterprise Risk
+  technology_context: ERP
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Regulatory Compliance
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Third Party Risk
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Internal Audit
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Fraud Detection
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Payment Security
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Fraud Prevention
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Transaction Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Financial Crime
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: AML
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Payment Fraud
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Real-Time Fraud Detection
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM Safer Payments
+- industry: Financial Services
+  semantic: Financial AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Banking AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: AI Banking
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Financial Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Risk Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Digital Banking
+  technology_context: Analytics
+  ibm_products:
+  - Watson Financial Services
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Financial Automation
+  technology_context: Automation
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: RegTech
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Regulatory Technology
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Compliance Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Financial Compliance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Risk & Compliance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Core Banking
+  technology_context: ERP
+  ibm_products:
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Bank Modernization
+  technology_context: ERP
+  ibm_products:
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Bank Transformation
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Banking Platform
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Financial Platform
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Banking Platform
+- industry: Financial Services
+  semantic: Enterprise Risk Management
+  technology_context: ERP
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Governance Risk Compliance
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM OpenPages
+- industry: Financial Services
+  semantic: Enterprise AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: AI Transformation
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: AI Adoption
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: AI Strategy
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Risk AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Financial Services
+- industry: Financial Services
+  semantic: Compliance AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM RegTech Suite
+- industry: Financial Services
+  semantic: Fraud AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Safer Payments
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare AI
+  technology_context: Healthcare_IT
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Clinical AI
+  technology_context: Healthcare_IT
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Medical AI
+  technology_context: Healthcare_IT
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Decision Support
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Hospital Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Watson Health
+- industry: Healthcare & Life Sciences
+  semantic: Drug Information
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Micromedex
+- industry: Healthcare & Life Sciences
+  semantic: Medication Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Micromedex
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Support
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Micromedex
+- industry: Healthcare & Life Sciences
+  semantic: Drug Database
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Micromedex
+- industry: Healthcare & Life Sciences
+  semantic: Medication Safety
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Micromedex
+- industry: Healthcare & Life Sciences
+  semantic: Health Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Truven Health Analytics
+- industry: Healthcare & Life Sciences
+  semantic: Population Health
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Truven Health Analytics
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare Data
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Truven Health Analytics
+  - IBM Health Data Platform
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Truven Health Analytics
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare Intelligence
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Truven Health Analytics
+- industry: Healthcare & Life Sciences
+  semantic: Patient AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Healthcare & Life Sciences
+  semantic: Patient Engagement
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Automation
+  technology_context: Automation
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Data
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Health Data Platform
+- industry: Healthcare & Life Sciences
+  semantic: Electronic Health Records
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Health Data Platform
+- industry: Healthcare & Life Sciences
+  semantic: EHR
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Health Data Platform
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare Platform
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Health Data Platform
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare AI Assistant
+  technology_context: Healthcare_IT
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Healthcare & Life Sciences
+  semantic: Clinical Assistant
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Healthcare & Life Sciences
+  semantic: Healthcare Automation
+  technology_context: Automation
+  ibm_products:
+  - watsonx Patient AI Agent
+- industry: Manufacturing & Industry 4.0
+  semantic: Asset Management
+  technology_context: Asset_Management
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Enterprise Asset Management
+  technology_context: Asset_Management
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: EAM
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Predictive Maintenance
+  technology_context: Predictive_Maintenance
+  ibm_products:
+  - IBM Maximo
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Asset Performance Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Maintenance Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Industrial Maintenance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Reliability Engineering
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Work Order Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Maintenance Operations
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Condition Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+  - IBM MAS Monitor
+- industry: Manufacturing & Industry 4.0
+  semantic: Equipment Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Maintenance Scheduling
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo
+- industry: Manufacturing & Industry 4.0
+  semantic: Asset Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Monitor
+- industry: Manufacturing & Industry 4.0
+  semantic: Predictive Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Monitor
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Industrial Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Monitor
+- industry: Manufacturing & Industry 4.0
+  semantic: Equipment Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Monitor
+- industry: Manufacturing & Industry 4.0
+  semantic: Remote Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Monitor
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Failure Prediction
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Equipment Failure
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Systems Engineering
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Engineering Lifecycle
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Product Development
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Requirements Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Engineering Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Model Based Systems Engineering
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Engineering Suite
+- industry: Manufacturing & Industry 4.0
+  semantic: Supply Chain
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Supply Chain Analytics
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Demand Forecasting
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Inventory Optimization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Supply Chain Visibility
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Supply Chain AI
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Industrial IoT
+  technology_context: IoT
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: IoT Platform
+  technology_context: IoT
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Connected Assets
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Connected Devices
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Smart Factory
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Industry 4.0
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Edge Computing
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Predictive Machine Learning
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Asset Reliability
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM MAS Predict
+- industry: Manufacturing & Industry 4.0
+  semantic: Supply Chain Logistics
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Intelligence
+- industry: Manufacturing & Industry 4.0
+  semantic: Predictive AI
+  technology_context: Predictive_Maintenance
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Industrial AI
+  technology_context: Manufacturing_IT
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Manufacturing AI
+  technology_context: Manufacturing_IT
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Factory AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Manufacturing & Industry 4.0
+  semantic: Industrial Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT Platform
+- industry: Retail & Consumer Goods
+  semantic: Supply Chain
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Sterling Supply Chain
+- industry: Retail & Consumer Goods
+  semantic: Inventory Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Sterling Supply Chain
+- industry: Retail & Consumer Goods
+  semantic: Order Fulfillment
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Sterling Supply Chain
+  - IBM Order Management
+- industry: Retail & Consumer Goods
+  semantic: Warehouse Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Sterling Supply Chain
+- industry: Retail & Consumer Goods
+  semantic: Supply Chain Visibility
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Sterling Supply Chain
+- industry: Retail & Consumer Goods
+  semantic: Order Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Order Management
+- industry: Retail & Consumer Goods
+  semantic: Retail Operations
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Order Management
+  - IBM Store Engagement
+- industry: Retail & Consumer Goods
+  semantic: Omnichannel
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Order Management
+- industry: Retail & Consumer Goods
+  semantic: Store Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Store Engagement
+- industry: Retail & Consumer Goods
+  semantic: Point of Sale
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Store Engagement
+- industry: Retail & Consumer Goods
+  semantic: Retail Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Store Engagement
+- industry: Retail & Consumer Goods
+  semantic: Advertising AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Marketing AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Customer Personalization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Digital Advertising
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Marketing Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Business Planning
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Planning Analytics
+- industry: Retail & Consumer Goods
+  semantic: Financial Planning
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Planning Analytics
+- industry: Retail & Consumer Goods
+  semantic: Budgeting
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Planning Analytics
+- industry: Retail & Consumer Goods
+  semantic: Forecasting
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Planning Analytics
+- industry: Retail & Consumer Goods
+  semantic: Performance Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Planning Analytics
+- industry: Retail & Consumer Goods
+  semantic: Digital Commerce
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Order Management
+- industry: Retail & Consumer Goods
+  semantic: Retail Customer Experience
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Store Engagement
+- industry: Retail & Consumer Goods
+  semantic: Retail AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Personalization AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Demand Forecasting AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Retail & Consumer Goods
+  semantic: Commerce AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson Advertising
+- industry: Telecommunications
+  semantic: Network Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Telecommunications
+  semantic: Telecom Cloud
+  technology_context: Cloud
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Telecommunications
+  semantic: Cloud Native
+  technology_context: Cloud
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Telecommunications
+  semantic: 5G
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Telecommunications
+  semantic: Network Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Telecommunications
+  semantic: AIOps
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Concert
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Observability
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Concert
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Application Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Concert
+- industry: Telecommunications
+  semantic: Incident Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Concert
+- industry: Telecommunications
+  semantic: Application Performance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Turbonomic
+- industry: Telecommunications
+  semantic: Cloud Optimization
+  technology_context: Cloud
+  ibm_products:
+  - IBM Turbonomic
+- industry: Telecommunications
+  semantic: Infrastructure Optimization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Turbonomic
+- industry: Telecommunications
+  semantic: Resource Optimization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Turbonomic
+- industry: Telecommunications
+  semantic: Incident Response
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Root Cause Analysis
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: IT Automation
+  technology_context: Automation
+  ibm_products:
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Network Performance Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Turbonomic
+- industry: Telecommunications
+  semantic: IT Operations Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Concert
+- industry: Telecommunications
+  semantic: Network AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Telecom AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson AIOps
+- industry: Telecommunications
+  semantic: Network Automation AI
+  technology_context: Automation
+  ibm_products:
+  - IBM Telco Network Cloud Manager
+- industry: Cross-Industry
+  semantic: Kubernetes
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Red Hat OpenShift
+- industry: Cross-Industry
+  semantic: Cloud Platform
+  technology_context: Cloud
+  ibm_products:
+  - Red Hat OpenShift
+- industry: Cross-Industry
+  semantic: Hybrid Cloud
+  technology_context: Cloud
+  ibm_products:
+  - Red Hat OpenShift
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: Container Platform
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Red Hat OpenShift
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: SIEM
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: Cybersecurity
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: Threat Detection
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: Security Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: SOC
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: Security Operations
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Security QRadar
+- industry: Cross-Industry
+  semantic: Generative AI
+  technology_context: Generative_AI
+  ibm_products:
+  - IBM watsonx.ai
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: Foundation Models
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: Large Language Models
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: LLM
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: Enterprise AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: AI Platform
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+- industry: Cross-Industry
+  semantic: AI Governance
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM watsonx.governance
+- industry: Cross-Industry
+  semantic: Responsible AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.governance
+- industry: Cross-Industry
+  semantic: Model Governance
+  technology_context: Cybersecurity
+  ibm_products:
+  - IBM watsonx.governance
+- industry: Cross-Industry
+  semantic: AI Compliance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.governance
+- industry: Cross-Industry
+  semantic: AI Risk
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.governance
+- industry: Cross-Industry
+  semantic: Workflow Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Digital Assistant
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Process Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Cloud Native
+  technology_context: Cloud
+  ibm_products:
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: Application Modernization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: OpenShift
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: Enterprise DevOps
+  technology_context: ERP
+  ibm_products:
+  - Red Hat OpenShift
+- industry: Cross-Industry
+  semantic: Enterprise AI Assistant
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Enterprise Business Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: AI Transformation
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+- industry: Cross-Industry
+  semantic: AI Adoption
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+- industry: Cross-Industry
+  semantic: AI Strategy
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+- industry: Cross-Industry
+  semantic: AI Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: AI Agent
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: AI Agents
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Enterprise AI Agent
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: AI Copilot
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Intelligent Automation
+  technology_context: Automation
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Cross-Industry
+  semantic: Agentic AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx.ai
+- industry: Cross-Industry
+  semantic: AI Modernization
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: AI Infrastructure
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud Pak Suite
+- industry: Cross-Industry
+  semantic: Enterprise LLM
+  technology_context: ERP
+  ibm_products:
+  - IBM Granite Models
+- industry: Cross-Industry
+  semantic: AI Orchestration
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM watsonx Orchestrate
+- industry: Government & Public Sector
+  semantic: Government Cloud
+  technology_context: Cloud
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Public Sector Cloud
+  technology_context: Cloud
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Government Infrastructure
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Mainframe
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Z
+- industry: Government & Public Sector
+  semantic: Enterprise Computing
+  technology_context: ERP
+  ibm_products:
+  - IBM Z
+- industry: Government & Public Sector
+  semantic: Mission Critical
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Z
+- industry: Government & Public Sector
+  semantic: High Availability
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Z
+- industry: Government & Public Sector
+  semantic: Transaction Processing
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Z
+- industry: Government & Public Sector
+  semantic: Government Secure Cloud
+  technology_context: Cloud
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Government AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Citizen AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Government & Public Sector
+  semantic: Public Sector AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Cloud for Government
+- industry: Energy & Utilities
+  semantic: Utility Asset Management
+  technology_context: Asset_Management
+  ibm_products:
+  - IBM Maximo for Utilities
+- industry: Energy & Utilities
+  semantic: Grid Maintenance
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo for Utilities
+- industry: Energy & Utilities
+  semantic: Asset Lifecycle Management
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Maximo for Utilities
+- industry: Energy & Utilities
+  semantic: Predictive Maintenance
+  technology_context: Predictive_Maintenance
+  ibm_products:
+  - IBM Maximo for Utilities
+- industry: Energy & Utilities
+  semantic: Energy Asset Management
+  technology_context: Asset_Management
+  ibm_products:
+  - IBM Maximo for Utilities
+- industry: Energy & Utilities
+  semantic: ESG
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Environmental Intelligence Suite
+- industry: Energy & Utilities
+  semantic: Climate Risk
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Environmental Intelligence Suite
+- industry: Energy & Utilities
+  semantic: Weather Intelligence
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Environmental Intelligence Suite
+- industry: Energy & Utilities
+  semantic: Environmental Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Environmental Intelligence Suite
+- industry: Energy & Utilities
+  semantic: Energy Supply Chain
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Energy
+- industry: Energy & Utilities
+  semantic: Energy Logistics
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Energy
+- industry: Energy & Utilities
+  semantic: Utility Supply Chain
+  technology_context: Supply_Chain
+  ibm_products:
+  - IBM Supply Chain Energy
+- industry: Energy & Utilities
+  semantic: Industrial IoT
+  technology_context: IoT
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Energy IoT
+  technology_context: IoT
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Smart Grid
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Remote Monitoring
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Energy Analytics
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Utility Operations
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - IBM Supply Chain Energy
+- industry: Energy & Utilities
+  semantic: Energy AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Grid AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy
+- industry: Energy & Utilities
+  semantic: Utility AI
+  technology_context: Artificial_Intelligence
+  ibm_products:
+  - Watson IoT for Energy

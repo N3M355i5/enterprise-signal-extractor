@@ -1,0 +1,255 @@
+# Business events: what organizational activity is occurring?
+# Detectors match keywords/patterns; commitment_modifiers adjust confidence.
+
+version: 1
+
+events:
+  Investment:
+    description: Capital allocation toward technology, infrastructure, or R&D
+    keywords:
+      strong:
+        - invested in
+        - investment in
+        - invests in
+        - capital investment
+        - capital expenditure
+        - capex
+        - earmarked
+        - funding round
+        - series a
+        - series b
+        - will invest
+        - spending billions
+      moderate:
+        - financial commitment
+        - allocated budget
+        - backed by
+        - financing for
+        - with funding
+    patterns:
+      - "\\b(invest(ed|s|ing)?\\s+(in|into)|investment\\s+in|allocat(ed|e)\\s+.*\\b(budget|capital))\\b"
+      - "\\b(raised\\s+\\$|secured\\s+\\$|\\€\\s*\\d|\\$\\s*\\d).{0,40}\\b(invest|fund|financ)"
+      - "\\b(spending|invest)\\s+.{0,20}\\b(billion|million)\\b"
+
+  Technology_Adoption:
+    description: Deploying, rolling out, or implementing a technology
+    keywords:
+      strong:
+        - deployed
+        - rollout
+        - roll out
+        - implemented
+        - adoption
+        - adopted
+        - go-live
+        - production
+        - launched platform
+        - is using ai
+        - using ai to
+        - uses artificial intelligence
+      moderate:
+        - uses
+        - utilizing
+        - leveraging
+        - running on
+        - migrated to
+        - is using
+    patterns:
+      - "\\b(deploy(ed|s|ment)?|implement(ed|s|ation)?|adopt(ed|s|ion)?)\\b"
+      - "\\b(using|uses)\\s+.{0,30}\\b(ai|artificial intelligence)\\b"
+
+  Modernization:
+    description: Legacy replacement, cloud migration, or digital transformation
+    keywords:
+      strong:
+        - modernization
+        - modernisation
+        - digital transformation
+        - legacy replacement
+        - cloud migration
+        - migrate to cloud
+        - re-platform
+        - upgrade infrastructure
+      moderate:
+        - transform
+        - overhaul
+        - refresh
+        - next-generation
+    patterns:
+      - "\\b(moderniz(e|ation)|digit(al)?\\s+transform(ation)?|cloud\\s+migrat)\\b"
+
+  Hiring:
+    description: Building teams or roles tied to technology capability
+    keywords:
+      strong:
+        - hired
+        - hiring
+        - appoints
+        - appointed as
+        - chief data officer
+        - chief ai officer
+        - chief technology officer
+        - chief information officer
+        - named as cto
+        - named as cio
+      moderate:
+        - job openings for
+        - head of engineering
+        - head of data
+        - head of ai
+        - head of it
+    patterns:
+      - "\\b(hir(ed|ing)|appoint(ed|s|ment)|recruit(s|ed|ing|ment))\\b"
+      - "\\b(chief\\s+(data|ai|technology|information|digital)\\s+officer|\\bcto\\b|\\bcio\\b)\\b"
+      - "\\bnamed as (cto|cio)\\b"
+
+  Acquisition:
+    description: M&A that adds technology capability or products
+    keywords:
+      strong:
+        - acquired
+        - acquisition
+        - merger
+        - merged
+        - bought
+        - purchase of
+        - takeover
+        - divestiture
+        - divest
+        - selling the
+        - spin-off
+        - spinoff
+      moderate:
+        - deal
+        - transaction
+        - pivot
+        - selling
+    patterns:
+      - "\\b(acquir(ed|es|ition)|merg(ed|er)|bought)\\b"
+      - "\\b(pivot|divest(iture|ing)?|selling\\s+the|spin[- ]?off)\\b"
+
+  Expansion:
+    description: Geographic, capacity, or market expansion involving technology
+    keywords:
+      strong:
+        - expansion
+        - expanded
+        - new facility
+        - new plant
+        - new data center
+        - opened office
+        - opened its
+        - scale up
+        - ramp up
+        - set up
+        - new unit
+        - regional expansion
+      moderate:
+        - growth
+        - entering market
+        - international
+        - announced the new
+    patterns:
+      - "\\b(expand(ed|s|ion)|new\\s+(facility|plant|data\\s*cent(er|re)|unit|division))\\b"
+      - "\\b(opened\\s+(its|a)|ramp\\s+up|set\\s+up)\\b"
+      - "\\bannounced\\b.{0,40}\\b(new unit|new division|cloud)\\b"
+
+  Partnership:
+    description: Strategic alliance with a vendor or integrator
+    keywords:
+      strong:
+        - partnership
+        - partnered
+        - alliance
+        - strategic agreement
+        - collaboration with
+        - signed agreement
+        - jointly develop
+        - joint development
+      moderate:
+        - works with
+        - teaming
+        - joint venture
+        - plan to jointly
+        - collaboration
+    patterns:
+      - "\\b(partner(ship|ed|s)?|alliance|collaborat(e|ion))\\b"
+      - "\\b(jointly\\s+develop|joint\\s+development|plan\\s+to\\s+jointly)\\b"
+
+  Compliance:
+    description: Regulatory, security, or ESG compliance driving technology change
+    keywords:
+      strong:
+        - compliance
+        - regulatory
+        - gdpr
+        - iso 27001
+        - audit
+        - certification
+        - esg reporting
+      moderate:
+        - mandate
+        - regulation
+        - standard
+    patterns:
+      - "\\b(compli(ance|ant)|regulat(ory|ion)|certif(ied|ication))\\b"
+
+  Operational_Challenge:
+    description: Pain points that create technology need (downtime, inefficiency)
+    keywords:
+      strong:
+        - downtime
+        - outage
+        - inefficiency
+        - bottleneck
+        - supply disruption
+        - maintenance cost
+        - unplanned shutdown
+      moderate:
+        - challenge
+        - struggle
+        - delay
+        - risk
+    patterns:
+      - "\\b(downtime|outage|bottleneck|disruption|inefficien)\\b"
+
+  Innovation:
+    description: R&D, pilots, PoCs, or innovation programs (pre-production)
+    keywords:
+      strong:
+        - pilot
+        - proof of concept
+        - poc
+        - innovation lab
+        - research program
+        - prototype
+        - r&d
+      moderate:
+        - exploring
+        - testing
+        - trial
+        - experiment
+        - early stages
+        - planning for
+    patterns:
+      - "\\b(pilot|proof\\s+of\\s+concept|innovation\\s+lab|prototype|r&d)\\b"
+      - "\\b(early\\s+stages\\s+of\\s+planning|planning\\s+for\\s+ai)\\b"
+
+# Commitment modifiers applied after event detection (multiplicative penalty)
+commitment_modifiers:
+  deployed:
+    patterns:
+      - "\\b(deployed|in production|live|operational|go-live)\\b"
+    multiplier: 1.0
+  announced:
+    patterns:
+      - "\\b(announced|plans to|will invest|intends to|committed to)\\b"
+    multiplier: 0.85
+  planning:
+    patterns:
+      - "\\b(exploring|considering|may|might|could|evaluating|pilot)\\b"
+    multiplier: 0.55
+  partnership_only:
+    patterns:
+      - "\\b(partner(ed|ship)|works with|via vendor)\\b"
+    multiplier: 0.7

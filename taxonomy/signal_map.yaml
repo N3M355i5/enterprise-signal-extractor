@@ -1,0 +1,277 @@
+# Maps (business_event, technology_context) → canonical_signal.
+# First matching row wins (order matters for specificity).
+# Use canonical id from canonical_signals.yaml.
+
+version: 1
+
+# Fallback when event detected but tech context is weak/generic
+fallbacks:
+  - business_event: Investment
+    technology_context: "*"
+    canonical_signal: Data_Platform_Investment
+    min_tech_score: 0.0
+    notes: "Generic investment; prefer specific tech if score >= 0.4"
+
+  - business_event: Modernization
+    technology_context: "*"
+    canonical_signal: Digital_Transformation_Initiative
+    min_tech_score: 0.0
+
+  - business_event: Innovation
+    technology_context: "*"
+    canonical_signal: Innovation_Lab_Launch
+    min_tech_score: 0.0
+
+  - business_event: Partnership
+    technology_context: "*"
+    canonical_signal: Strategic_Tech_Partnership
+    min_tech_score: 0.0
+
+  - business_event: Operational_Challenge
+    technology_context: "*"
+    canonical_signal: Operational_Tech_Need
+    min_tech_score: 0.0
+
+  - business_event: Compliance
+    technology_context: "*"
+    canonical_signal: Compliance_Driven_Tech
+    min_tech_score: 0.0
+
+  - business_event: Expansion
+    technology_context: "*"
+    canonical_signal: Tech_Expansion
+    min_tech_score: 0.0
+
+  - business_event: Hiring
+    technology_context: "*"
+    canonical_signal: Technology_Talent_Expansion
+    min_tech_score: 0.0
+
+  - business_event: Acquisition
+    technology_context: "*"
+    canonical_signal: Technology_Acquisition
+    min_tech_score: 0.0
+
+  - business_event: Technology_Adoption
+    technology_context: "*"
+    canonical_signal: Digital_Transformation_Initiative
+    min_tech_score: 0.0
+
+mappings:
+  - business_event: Technology_Adoption
+    technology_context: Artificial_Intelligence
+    canonical_signal: Enterprise_AI_Adoption
+
+  - business_event: Technology_Adoption
+    technology_context: Asset_Management
+    canonical_signal: Asset_Management_Modernization
+
+  - business_event: Technology_Adoption
+    technology_context: ERP
+    canonical_signal: ERP_Modernization
+
+  - business_event: Technology_Adoption
+    technology_context: Manufacturing_IT
+    canonical_signal: Smart_Manufacturing_Investment
+
+  - business_event: Technology_Adoption
+    technology_context: Analytics
+    canonical_signal: Data_Platform_Investment
+
+  - business_event: Technology_Adoption
+    technology_context: Automation
+    canonical_signal: Automation_Expansion
+
+  - business_event: Technology_Adoption
+    technology_context: Cybersecurity
+    canonical_signal: Cybersecurity_Modernization
+
+  - business_event: Expansion
+    technology_context: Artificial_Intelligence
+    canonical_signal: Tech_Expansion
+
+  - business_event: Expansion
+    technology_context: Generative_AI
+    canonical_signal: Tech_Expansion
+
+  - business_event: Expansion
+    technology_context: Cloud
+    canonical_signal: Tech_Expansion
+
+  - business_event: Innovation
+    technology_context: Automation
+    canonical_signal: AI_Innovation_Program
+
+  - business_event: Investment
+    technology_context: Healthcare_IT
+    canonical_signal: Healthcare_IT_Modernization
+
+  - business_event: Acquisition
+    technology_context: Artificial_Intelligence
+    canonical_signal: Technology_Acquisition
+
+  - business_event: Acquisition
+    technology_context: Healthcare_IT
+    canonical_signal: Technology_Acquisition
+
+  - business_event: Modernization
+    technology_context: Automation
+    canonical_signal: Automation_Expansion
+
+  - business_event: Partnership
+    technology_context: Manufacturing_IT
+    canonical_signal: Strategic_Tech_Partnership
+
+  # --- AI / GenAI ---
+  - business_event: Investment
+    technology_context: Generative_AI
+    canonical_signal: Generative_AI_Investment
+
+  - business_event: Investment
+    technology_context: Artificial_Intelligence
+    canonical_signal: Enterprise_AI_Investment
+
+  - business_event: Technology_Adoption
+    technology_context: Generative_AI
+    canonical_signal: Generative_AI_Adoption
+
+  - business_event: Technology_Adoption
+    technology_context: Artificial_Intelligence
+    canonical_signal: Enterprise_AI_Adoption
+
+  - business_event: Innovation
+    technology_context: Artificial_Intelligence
+    canonical_signal: AI_Innovation_Program
+
+  - business_event: Innovation
+    technology_context: Generative_AI
+    canonical_signal: AI_Innovation_Program
+
+  - business_event: Partnership
+    technology_context: Artificial_Intelligence
+    canonical_signal: AI_Partnership
+
+  - business_event: Partnership
+    technology_context: Generative_AI
+    canonical_signal: AI_Partnership
+
+  - business_event: Hiring
+    technology_context: Artificial_Intelligence
+    canonical_signal: Technology_Talent_Expansion
+
+  # --- Cloud ---
+  - business_event: Modernization
+    technology_context: Cloud
+    canonical_signal: Cloud_Modernization
+
+  - business_event: Investment
+    technology_context: Cloud
+    canonical_signal: Cloud_Investment
+
+  - business_event: Technology_Adoption
+    technology_context: Cloud
+    canonical_signal: Cloud_Adoption
+
+  - business_event: Partnership
+    technology_context: Cloud
+    canonical_signal: Cloud_Partnership
+
+  - business_event: Modernization
+    technology_context: Analytics
+    canonical_signal: Data_Platform_Investment
+
+  - business_event: Investment
+    technology_context: Analytics
+    canonical_signal: Analytics_Platform_Investment
+
+  # --- Asset / Maintenance / Digital Twin ---
+  - business_event: Technology_Adoption
+    technology_context: Predictive_Maintenance
+    canonical_signal: Predictive_Maintenance_Adoption
+
+  - business_event: Modernization
+    technology_context: Asset_Management
+    canonical_signal: Asset_Management_Modernization
+
+  - business_event: Investment
+    technology_context: Asset_Management
+    canonical_signal: Asset_Management_Modernization
+
+  - business_event: Technology_Adoption
+    technology_context: Digital_Twin
+    canonical_signal: Digital_Twin_Deployment
+
+  - business_event: Investment
+    technology_context: Digital_Twin
+    canonical_signal: Digital_Twin_Deployment
+
+  # --- Supply chain ---
+  - business_event: Modernization
+    technology_context: Supply_Chain
+    canonical_signal: Supply_Chain_Digitalization
+
+  - business_event: Technology_Adoption
+    technology_context: Supply_Chain
+    canonical_signal: Supply_Chain_Digitalization
+
+  - business_event: Investment
+    technology_context: Supply_Chain
+    canonical_signal: Supply_Chain_Investment
+
+  # --- Security ---
+  - business_event: Investment
+    technology_context: Cybersecurity
+    canonical_signal: Cybersecurity_Investment
+
+  - business_event: Modernization
+    technology_context: Cybersecurity
+    canonical_signal: Cybersecurity_Modernization
+
+  - business_event: Compliance
+    technology_context: Cybersecurity
+    canonical_signal: Cybersecurity_Modernization
+
+  # --- Automation / IoT / Manufacturing ---
+  - business_event: Expansion
+    technology_context: Automation
+    canonical_signal: Automation_Expansion
+
+  - business_event: Technology_Adoption
+    technology_context: Automation
+    canonical_signal: Automation_Expansion
+
+  - business_event: Technology_Adoption
+    technology_context: IoT
+    canonical_signal: IoT_Platform_Adoption
+
+  - business_event: Investment
+    technology_context: Manufacturing_IT
+    canonical_signal: Smart_Manufacturing_Investment
+
+  - business_event: Modernization
+    technology_context: Manufacturing_IT
+    canonical_signal: Smart_Manufacturing_Investment
+
+  # --- ERP / Sustainability / Healthcare ---
+  - business_event: Modernization
+    technology_context: ERP
+    canonical_signal: ERP_Modernization
+
+  - business_event: Investment
+    technology_context: Sustainability
+    canonical_signal: Sustainability_Tech_Investment
+
+  - business_event: Modernization
+    technology_context: Healthcare_IT
+    canonical_signal: Healthcare_IT_Modernization
+
+  - business_event: Technology_Adoption
+    technology_context: Healthcare_IT
+    canonical_signal: Healthcare_IT_Modernization
+
+  # --- Hybrid cloud (often explicit in text) ---
+  - business_event: Modernization
+    technology_context: Cloud
+    canonical_signal: Hybrid_Cloud_Strategy
+    required_keywords:
+      - hybrid
